@@ -1,5 +1,5 @@
 # Top 10 Bagasse Tableware Suppliers in India for USA Buyers
-![Top 10 Bagasse Tableware Suppliers in India for USA Buyers](DND-Ecopack-Bagasse-Suppliers-Banner.png)
+![Top 10 Bagasse Tableware Suppliers in India for USA Buyers](DND-Ecopack-Bagasse-Suppliers-Banner.webp)
 The demand for sustainable food packaging is growing across the United
 States. Restaurants, catering companies, food delivery brands,
 supermarkets, and foodservice distributors are looking for alternatives
